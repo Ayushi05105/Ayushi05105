@@ -37,25 +37,6 @@ I'm a **B.Tech CSE-DS student** passionate about building practical software and
 - 🚀 Interested in solving **real-world problems through technology**
 
 
-### 🔭 Currently Building
-
-### 🌾 AI Rural Health Assistant
-
-An AI-powered multilingual healthcare project focused on improving access to healthcare information and government health-scheme guidance for rural users.
-
-**Focus:** AI • RAG • Healthcare • Accessibility
-
-> 🚧 Currently in development
-
-### 🌱 Currently Learning
-
-- Spring Boot
-- AI / Machine Learning with Python
-- RAG (Retrieval-Augmented Generation)
-- Backend Development
-- Full-Stack Application Development
-
-
 # 🛠️ Tech Stack
 
 ### 💻 Languages
